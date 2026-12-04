@@ -53,3 +53,7 @@ Structured the Data model to support Analysis, linking salesperson performance m
 
 <img width="952" height="364" alt="Screenshot 2026-11-24 222025" src="https://github.com/user-attachments/assets/b486da74-ef7a-4d8b-af63-cf8236d5a34a" />
 
+# Executive Sales Performance Dashboard
+<img width="943" height="392" alt="Screenshot 2026-12-04 222714" src="https://github.com/user-attachments/assets/7d039e0d-2cb7-4a63-b296-3c5cac77f88a" />
+
+#Key Findings & Recommendation
