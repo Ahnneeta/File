@@ -78,7 +78,7 @@ These findings suggest that higher revenue generation doesn't necessarily transl
 - Understanding monthly sales performance against established targets enables enables management to identify periods of peak revenue generation, evaluate variations in target attainments and anticipate potential weaknesses in sales performance.
 It also highlights the importance of assessing sales performance using both revenue generated and target attainment, rather tan relying on either measure independently. This provides management with a more balanced basis for evaluating performance and making informed operational decisions.
 
-- Recommendations - Management should incorporate historical monthly ales trends and target attainment into its sales planning and forecasting processes.
+- Recommendations  Management should incorporate historical monthly ales trends and target attainment into its sales planning and forecasting processes.
 Particular attention should be given to months with significant deviations from established targets. Management should investigate the factors influencing these variations, review the suitability of monthly targets and adjust sales strategies and resource allocation accordingly.
 
 # Sales Shares By category
