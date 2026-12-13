@@ -56,4 +56,29 @@ Structured the Data model to support Analysis, linking salesperson performance m
 # Executive Sales Performance Dashboard
 <img width="943" height="392" alt="Screenshot 2026-12-04 222714" src="https://github.com/user-attachments/assets/7d039e0d-2cb7-4a63-b296-3c5cac77f88a" />
 
-#Key Findings & Recommendation
+## Key Findings & Recommendation
+# KPI's Sales Target Attainment
+- The Business recorded total sales of approximately $17.91 million over the reporting period (2019-2021), achieving an overall target attainment of 103.72%.
+- Actual sales exceeded the established target by approximately $641,923, representing a positive variance of 3.72%. This suggests that the cumulative sales target established by the management was attainable, providing evidence against concerns that the targets were excessively ambitious or unrealistic.
+- Failure to achieve established sales targets could constrain revenue growth, negatively affect profitability, and limit effective resource allocation.
+- positive- Exceeding the cumulative sals target indicates that the business generated revenue beyond its planned expectations. Sustained performance could support revenue growth, strengthen profitability and create opportunities for usiness expansion.
+- # Recommendation- 
+Management should adopt a data-driven approach to sales target setting, using historical performance as a reference when establishing future targets. Regular performance reviews should also be conducted at both individual & aggregate levels to identify performance gaps, assets, target feasibility & ensure sales expectations remain realistic & aligned with business capacity.
+
+# Monthly Sales Vs Targets
+- Monthly Sales and sales targets fluctuated throughout the reporting period, with variationsin revenue generation across individual months and years.
+- Overall(2019-2021): October recorded the highest highest monthly sales of $1,957,468 against a target of $1,375,225, while February recorded the lowest monthly sales of #967,719 against a target of $560,666.
+- 2019: December recorded the highest monthly sales of %785,27, while February recorded the lowest monthly sales of %29,102, against a target of $29,895.
+- 2020: October recorded the highest monthly sales of $1,172,199 against a target of $542,669. February recorded the lowest sales of $34,842 as against a target of $496,832.
+- 2021: January recorded the highest monthly sales$70,580 against a target o $716,650 while March recorded the lowest sales of $44,027 against a target of $43,904.
+
+The comparison reveals differences between actual sales and established monthly targets: Overall, October exceeded its target by $582,234 (42,34%), while February exceeded its target by $407,053 (72.60%).
+These findings suggest that higher revenue generation doesn't necessarily translate into target attainment. Similarly, achieving or exceeding a sales target does not necessarily indicate that a month generated high revenue. For Example, January 2021 generated the most monthly sales for that year but fell slightly below its target. Conversely, March generated significantly lower sales but marginally exceeded its target.
+
+- Understanding monthly sales performance against established targets enables enables management to identify periods of peak revenue generation, evaluate variations in target attainments and anticipate potential weaknesses in sales performance.
+It also highlights the importance of assessing sales performance using both revenue generated and target attainment, rather tan relying on either measure independently. This provides management with a more balanced basis for evaluating performance and making informed operational decisions.
+
+- Recommendations - Management should incorporate historical monthly ales trends and target attainment into its sales planning and forecasting processes.
+Particular attention should be given to months with significant deviations from established targets. Management should investigate the factors influencing these variations, review the suitability of monthly targets and adjust sales strategies and resource allocation accordingly.
+
+# Sales Shares By category
