@@ -139,4 +139,21 @@ The business should also monitor demand patterns, supplier costs, and pricing ch
 Additionally, management should evaluate opportunities to improve the contribution of lower-ranked product groups through appropriate marketing, product positioning, and customer-demand analysis. This could help diversify revenue sources and reduce excessive dependence on a few leading products.
 
 # Salesperson Performance
-- 
+- The salesperson performance table provides an overview of individual sales performance, showing each salesperson's manager, assigned sales channel, total sales, overall sales target, target attainment, and sales variance.
+Seven salespeople exceeded their overall assigned targets, while five fell short.
+
+- Carla Ferreira recorded the highest combined sales revenue of $4,707,402, achieving 110.43% of her assigned target.
+Gustavo Barros achieved the highest overall target attainment at 180.63%, generating $664,172 against a target of $367,689.
+In contrast, Felipe Goncalves recorded the lowest overall target attainment at 73.87%, despite generating $1,676,337 in sales.
+These differences demonstrate that the highest revenue generator is not necessarily the salesperson with the highest target attainment. While total sales measure revenue generated, target attainment measures performance relative to assigned expectations.
+The category breakdown further shows differences in individual product-category contributions. Some salespeople generated revenue from both categories, while others recorded sales predominantly within one category.
+
+- Differences in individual sales performance provide management with insight into employee contributions, target achievement, and variations in sales generation.
+Identifying salespeople who consistently exceed their assigned targets can help management recognise effective sales practices and identify opportunities for knowledge sharing across the team.
+Similarly, lower target attainment may highlight areas requiring further investigation, including sales activity, customer demand, channel effectiveness, and the suitability of individual targets.
+Examining category-level sales contributions also helps management understand how individual salespeople contribute to the Food and Drinks categories, supporting more informed decisions about sales planning and resource allocation.
+# Recommendations
+- Management should conduct regular individual performance reviews using combined sales revenue and overall target attainment to assess salesperson performance.
+- High-performing salespeople should be evaluated to identify effective sales approaches that could be adopted across the wider team. For employees recording lower attainment, management should investigate possible performance gaps and provide appropriate support, training, or adjustments where necessary.
+- Additionally, management should monitor individual sales contributions across the Food and Drinks categories to identify category strengths, gaps in product engagement, and opportunities to improve sales performance.
+- Sales targets should also be reviewed periodically using historical performance and realistic sales opportunities to ensure that individual expectations remain attainable and aligned with business objectives.
