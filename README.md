@@ -82,3 +82,61 @@ It also highlights the importance of assessing sales performance using both reve
 Particular attention should be given to months with significant deviations from established targets. Management should investigate the factors influencing these variations, review the suitability of monthly targets and adjust sales strategies and resource allocation accordingly.
 
 # Sales Shares By category
+- The food category consistently accounted for the largest share of the company's sales revenue across all three years, while the drink category contributed the smaller share. 
+- 2019: food contributed 92% of total sales, while drinks accounted for 8%. 
+- 2020: Food contributed 91%, while drinks accounted for 9%.
+- 2021: Food contributed 90, while drinks accounted for 10%.
+- Overall (2019-2021): Food accounted for 91% of total sales, compared with 9% from drinks.
+
+- Although food remained the dominant category, its share declined slightly from 92% in 2019 to 90% in 2021. Conversely, the drink category's contribution increased from 85 to 10%.
+This suggests that while food remained the company's primary revenue driver, drinks made a gradually increasing contribution to overall sales.
+
+- The significant difference in revenue contribution highlights the company's reliance on the food category as its primary source of sales revenue. Understanding category level sales shares helps management identify the products driving revenue and assess how much each category contributes to the business.
+The gradual increase in the drink category's shares may also indicate an opportunity to explore its growing contribution to sales.
+# RECOMMENDATION
+- Management should prioritize effective inventory planning, product availability, and resource allocation for the food category, given its substantial contribution to revenue.
+At the same time, management should investigate the factors behind the gradual increase in drink sales and assess opportunities to strengthen the category's contribution without compromising the performance of the food category.
+
+# Sales By Channel
+- The business generated sales revenue through three channels: Retail, Distributor, and Online. Across the reporting period (2019–2021), Retail emerged as the largest contributor to total sales, followed by Distributor, while Online recorded the lowest contribution.
+Retail: $7,653,865 (46.77%)
+Distributor: $5,687,590 (34.74%)
+Online: $3,025,356 (18.49%)
+- Retail contributed 46.77% of total sales, making it the strongest revenue-generating channel. Distributor channel followed with 34.74%, while Online channel contributed 18.49%.
+Together, Retail and Distributor accounted for 81.51% of total sales, indicating that the business relies heavily on these two channels for revenue generation. The relatively lower contribution from Online suggests that it has a smaller role in the company's current sales structure.
+- The strong contribution from Retail presents an opportunity for continued revenue generation. However, excessive reliance on a limited number of sales channels may expose the business to channel-specific risks, particularly if disruptions affect either of its major revenue sources.
+- Furthermore, the lower contribution from Online may represent an opportunity for expansion. However, the commercial viability of such expansion should be assessed against its profitability, operating expenses, and customer acquisition costs.
+# RECOMMENDATION
+- Management should sustain the performance of the Retail and Distributor channels through effective sales planning, customer relationship management, and appropriate resource allocation.
+- Additionally, management should evaluate the growth potential of the Online channel by examining customer acquisition costs, conversion rates, operating expenses, and revenue generated. This would help determine whether increased investment in the channel is commercially viable.
+- Management should also consider diversifying its revenue sources to reduce excessive dependence on the two dominant channels and strengthen the business's resilience to channel-specific disruptions.
+
+# Top 4 Product Group By Sales 
+- The analysis identifies the four highest revenue-generating product groups within each of the two categories: Food and Drinks.
+- Food category- Wheat Flour with total sales of $4,473,241
+               Oil with $2,890,488
+               Yeasts made up $2,201,022
+               Flour with $1,661,807.
+Wheat Flour emerged as the highest revenue-generating product group, followed by Oil, Yeasts and Flour.
+- Drink category- Liquor with total sales of $1,139,472
+                  Imported Wine made $160,911
+                  Dry Wine with $141,831
+                  Energy Drink with total of $47,241.
+Liquor was the leading product group within the Drinks Category, generating approximately $1.14m in sales It was followed by Imported Wine, Dry Wine and Energy Drink.
+
+- Wheat Flour generated approximately $4.47 million, making it the strongest revenue contributor among the identified product groups. Its sales exceeded those of the second-ranked product group, Oil, by approximately $1.58 million.
+Within the Drinks category, Liquor generated approximately $1.14 million, exceeding the second-ranked product group, Imported Wine, by approximately $978,561.
+The figures indicate that revenue generation is concentrated around particular product groups, with Wheat Flour playing a particularly significant role in the Food category and Liquor dominating the Drinks category.
+
+The comparison also highlights the substantial difference in sales contribution between the two categories' leading product groups.
+- Strong sales performance among key product groups creates opportunities for continued revenue generation and more effective product-level planning.
+However, heavy reliance on a limited number of products may expose the business to risks associated with changes in product prices, supplier availability, and shifts in customer demand.
+The relatively strong contribution from Wheat Flour and Liquor also highlights the importance of understanding individual product-group performance rather than assessing the Food and Drinks categories only at an aggregate level.
+
+# Recommendation
+- Management should prioritise effective inventory management and product availability for high-revenue-generating product groups, particularly Wheat Flour, Oil, and Liquor, to sustain their contribution to sales.
+The business should also monitor demand patterns, supplier costs, and pricing changes to identify potential risks that could affect the performance of these products.
+Additionally, management should evaluate opportunities to improve the contribution of lower-ranked product groups through appropriate marketing, product positioning, and customer-demand analysis. This could help diversify revenue sources and reduce excessive dependence on a few leading products.
+
+# Salesperson Performance
+- 
